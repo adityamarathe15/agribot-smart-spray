@@ -1,0 +1,25 @@
+model,speed_mps,compensated,inf_ms,hit_rate_pct,chemical_saved_pct
+YOLOv8n (PyTorch CPU),0.3,False,62.0,88.0,82.4
+YOLOv8n (PyTorch CPU),0.3,True,62.0,90.8,81.84
+YOLOv8n (PyTorch CPU),0.6,False,62.0,90.0,82.0
+YOLOv8n (PyTorch CPU),0.6,True,62.0,88.0,82.4
+YOLOv8n (PyTorch CPU),0.9,False,62.0,78.8,81.84
+YOLOv8n (PyTorch CPU),0.9,True,62.0,92.0,81.6
+YOLOv8n (PyTorch CPU),1.2,False,62.0,10.4,83.2
+YOLOv8n (PyTorch CPU),1.2,True,62.0,90.0,82.0
+YOLO11n (PyTorch CPU),0.3,False,48.0,88.8,82.24
+YOLO11n (PyTorch CPU),0.3,True,48.0,92.8,81.44
+YOLO11n (PyTorch CPU),0.6,False,48.0,94.0,81.2
+YOLO11n (PyTorch CPU),0.6,True,48.0,94.4,81.12
+YOLO11n (PyTorch CPU),0.9,False,48.0,91.2,81.44
+YOLO11n (PyTorch CPU),0.9,True,48.0,89.6,82.08
+YOLO11n (PyTorch CPU),1.2,False,48.0,45.6,81.92
+YOLO11n (PyTorch CPU),1.2,True,48.0,90.8,81.84
+YOLO11n (ONNX INT8),0.3,False,21.0,90.8,81.84
+YOLO11n (ONNX INT8),0.3,True,21.0,90.4,81.92
+YOLO11n (ONNX INT8),0.6,False,21.0,88.4,82.32
+YOLO11n (ONNX INT8),0.6,True,21.0,88.8,82.24
+YOLO11n (ONNX INT8),0.9,False,21.0,88.4,82.32
+YOLO11n (ONNX INT8),0.9,True,21.0,89.2,82.16
+YOLO11n (ONNX INT8),1.2,False,21.0,88.8,82.16
+YOLO11n (ONNX INT8),1.2,True,21.0,88.8,82.24
